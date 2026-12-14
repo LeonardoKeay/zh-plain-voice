@@ -2,6 +2,7 @@
 name: zh-plain-voice
 description: "Use when 要把文字改成中文人话、给人代笔、或写「你会说/他原话」式对照表。动笔前先逐字核对原文。"
 version: 1.0.0
+author: LK (LeonardoKeay)
 license: MIT
 metadata:
   hermes:
@@ -10,7 +11,7 @@ metadata:
 
 # 中文人话与代笔（zh-plain-voice）
 
-## 什么时候用（触发词）
+## When to Use / 什么时候用（触发词）
 
 说人话、更像人说的、去 AI 味、AI 腔、代笔、用我的口吻、以我的方式、改口吻、对照表、逐字校对、引语核对、他会怎么说、他说过、原话。
 
